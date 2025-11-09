@@ -1,0 +1,11 @@
+customer_id,customer_name,phone_number,salon_name,appointment_date,appointment_time,service,status
+C001,Madhu Kumar,1234567890,Glow Spa,2025-11-09,15:00,Haircut & Styling,scheduled
+C002,Priya Sharma,2345678901,Radiance Beauty,2025-11-09,14:00,Facial Treatment,scheduled
+C003,Aisha Patel,3456789012,Elegance Salon,2025-11-10,10:30,Manicure & Pedicure,scheduled
+C004,Sneha Reddy,4567890123,Bliss Spa,2025-11-10,16:00,Hair Coloring,scheduled
+C005,Kavya Mehta,5678901234,Serenity Salon,2025-11-11,11:00,Bridal Makeup,scheduled
+C006,Deepa Singh,6789012345,Glamour Studio,2025-11-11,13:30,Hair Spa,scheduled
+C007,Anjali Verma,7890123456,Pearl Beauty,2025-11-12,09:00,Threading,scheduled
+C008,Nisha Iyer,8901234567,Divine Looks,2025-11-12,15:30,Keratin Treatment,scheduled
+C009,Riya Desai,9012345678,Charm Salon,2025-11-13,12:00,Waxing,scheduled
+C010,Pooja Nair,1122334455,Luxe Beauty,2025-11-13,17:00,Full Body Massage,scheduled
